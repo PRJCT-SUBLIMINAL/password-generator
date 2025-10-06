@@ -10,13 +10,16 @@
 </head>
 <body>
     <div id="card-el">
-        <h1>Generate a <br> random password</h1>
+        <h1>Generate a</h1>
+        <h1 id="strong">random password:</h1>
 
         <h3>Never use an insecure password again.</h3>
 
-        <button id="gen-button" onclick="generatePasswords()">Generate passwords</button>
+        <h4>Char amount:</h4>
+        <input id="pwLength" type="range" min="8" max="16" step="1" value="8"></input>
+        <output id="pwOutput">8</output>
 
-        <hr></hr>
+        <button id="gen-button" onclick="generatePasswords()">Generate passwords</button>
 
         <div id="password-containers">
             <p id="pwcontainer1"></p>

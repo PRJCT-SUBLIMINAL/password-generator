@@ -6,10 +6,20 @@ const characters = ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O"
 const pwContainer1 = document.getElementById('pwcontainer1');
 const pwContainer2 = document.getElementById('pwcontainer2');
 
+const slider = document.getElementById('pwLength');
+const sliderOut = document.getElementById('pwOutput');
+
+let passwordLength = 8
+
+slider.addEventListener('input', ()=> {
+    sliderOut.textContent = slider.value
+    passwordLength = slider.value
+})
+
 function generateSinglePassword() {
     let password = ''
 
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < passwordLength; i++) {
         const randomChar = Math.floor(Math.random() * characters.length)
 
         password += characters[randomChar]
@@ -22,3 +32,11 @@ function generatePasswords() {
     pwContainer1.textContent = generateSinglePassword();
     pwContainer2.textContent = generateSinglePassword();
 };
+
+pwContainer1.addEventListener('click', ()=> {
+    navigator.clipboard.writeText(pwContainer1.textContent);
+});
+
+pwContainer2.addEventListener('click', ()=> {
+    navigator.clipboard.writeText(pwContainer2.textContent)
+})

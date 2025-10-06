@@ -1,21 +1,28 @@
 body {
     margin: 0px;
-}
-
-hr {
-    color: black;
+    text-shadow: 0px 0px 5px black;
 }
 
 button {
-    margin: 0px auto;
-    margin-top: 50px;
+    margin: 10px auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
     padding: 5px;
     width: 200px;
     border-radius: 5px;
+    border: 3px solid rgba(0, 0, 0, 0.219);
 
     font-size: 18px;
+    color: #A7F3D0;
 
     cursor: pointer;
+
+    background: #111827;
+}
+
+button:hover {
+    background: #181e2c;
+    box-shadow: 0px 0px 2px #10B981;
 }
 
 #card-el {
@@ -30,31 +37,85 @@ button {
 
     transform: translate(-50%, -50%);
 
-    height: 300px;
+    height: 380px;
     width: 400px;
-    border: 1px solid black;
-    border-radius: 10px;
+    border: 10px solid #111827;
+    border-radius: 20px;
+
+    background: linear-gradient(340deg, #1F2937 0%, #374151 90%);
 
     padding: 40px;
     padding-top: 20px;
 }
 
+#strong {
+    margin-top: 0px;
+}
+
 #card-el > h1 {
     margin-bottom: 0px;
+    color: #A7F3D0;
+}
+
+#card-el > #strong {
+    color: #10B981;
 }
 
 #card-el > h3 {
-    margin-top: 0px;
+    margin-top: 10px;
+    color: #A7F3D0;
 }
 
 #password-containers {
     display: flex;
     justify-content: space-between;
+    margin-top: -5px;
 }
 
 #pwcontainer1, #pwcontainer2 {
     padding: 5px;
     border-radius: 5px;
-    border: 1px solid black;
+    border: 3px solid rgba(0, 0, 0, 0.219);
     width: 160px;
+    height: 20px;
+
+    text-align: center;
+    color: #10B981;
+
+    cursor: copy;
+}
+
+h4 {
+    color: #A7F3D0;
+    text-align: center;
+}
+
+#pwOutput {
+    text-align: center;
+    color: #A7F3D0;
+}
+
+#pwcontainer1:hover, #pwcontainer2:hover {
+    box-shadow: 0px 0px 2px #10B981;
+}
+
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 300px;
+    height: 6px;
+    align-self: center;
+    margin-top: -10px;
+    margin-bottom: 10px;
+
+    background-color: rgba(0, 0, 0, 0.219);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    background: #10B981;
+    border-radius: 100px;
 }
